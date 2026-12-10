@@ -1,0 +1,2 @@
+# kshra
+Perlaksanaan Rukun Islam
